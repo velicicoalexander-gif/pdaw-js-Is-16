@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clinica Zâmbet</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="card">
+    <h2>🦷 Clinica Zâmbet</h2>
+    <p class="subtitle">Selectează numărul de ședințe</p>
+
+    <div class="counter-box">
+      <button id="btnMinus" class="btn gri">-</button>
+      <div class="count-info">
+        <span id="numar">0</span>
+        <small>ședințe</small>
+      </div>
+      <button id="btnPlus" class="btn">+</button>
+    </div>
+
+    <p class="pret-unitar">400 lei / ședință</p>
+    <p class="total-text">Total: <span id="total">0</span> lei</p>
+
+    <div id="etichetaReducere" class="badge verde ascuns">
+      Reducere 10% de la 3 ședințe
+    </div>
+
+    <div id="mesajMax" class="badge galben ascuns">
+      Cel mult 6 ședințe pe an
+    </div>
+
+    <button id="btnReset" class="btn-reset">Resetează</button>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
